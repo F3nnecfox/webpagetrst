@@ -4,7 +4,7 @@ const Node = {
         id: “”;//number
         when: [“”,0,0,0];//BC or AC,y,m,d
         name: “”;
-        who: “”;
+        who: [];
         content: “”; //markdown file path
         from: []; //ids
     }
