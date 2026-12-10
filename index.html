@@ -1,11 +1,17 @@
+<html>
 <body>
-    <script src="./main.js">
     <div id = "nodes">
         <!-- js objcs -->
     </div>
     <div id="md">
         <!-- markdowntext -->
     </div>
+     <script>
+        const Nodes = document.getElementbyID("nodes");
+        for(let i = 1; i<2000;i++){
+            Nodes.insertAdjacentHTML("beforeend",`<div id=${i}>${i}</div>`);
+        }
+    </script>
 </body>
-
+</html>
 
